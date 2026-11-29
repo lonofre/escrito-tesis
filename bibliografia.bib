@@ -1084,3 +1084,38 @@ series = {SODA '07}
   primaryClass={cs.CL},
   url={https://arxiv.org/abs/2305.15425}, 
 }
+
+@article{haslett-cai-2025-much,
+  title = "How Much Semantic Information is Available in Large Language Model Tokens?",
+  author = "Haslett, David A.  and
+    Cai, Zhenguang G.",
+  journal = "Transactions of the Association for Computational Linguistics",
+  volume = "13",
+  year = "2025",
+  address = "Cambridge, MA",
+  publisher = "MIT Press",
+  url = "https://aclanthology.org/2025.tacl-1.20/",
+  doi = "10.1162/tacl_a_00747",
+  pages = "408--423",
+  abstract = "Large language models segment many words into multiple tokens, and companies that make those models claim that meaningful subword tokens are essential. To investigate whether subword tokens bear meaning, we segmented tens of thousands of words from each of 41 languages according to three generations of GPT tokenizers. We found that words sharing tokens are more semantically similar than expected by chance or expected from length alone, that tokens capture morphological information even when they don{'}t look like morphemes, and that tokens capture more information than is explained by morphology. In languages that use a script other than the Latin alphabet, GPT-4 tokens are uninformative, but GPT-4o has improved this situation. These results suggest that comparing tokens to morphemes overlooks the wider variety of semantic information available in word form and that standard tokenization methods successfully capture much of that information."
+}
+
+@inproceedings{arnett-bergen-2025-language,
+  title = "Why do language models perform worse for morphologically complex languages?",
+  author = "Arnett, Catherine  and
+    Bergen, Benjamin",
+  editor = "Rambow, Owen  and
+    Wanner, Leo  and
+    Apidianaki, Marianna  and
+    Al-Khalifa, Hend  and
+    Eugenio, Barbara Di  and
+    Schockaert, Steven",
+  booktitle = "Proceedings of the 31st International Conference on Computational Linguistics",
+  month = jan,
+  year = "2025",
+  address = "Abu Dhabi, UAE",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.coling-main.441/",
+  pages = "6607--6623",
+  abstract = "Language models perform differently across languages. It has been previously suggested that morphological typology may explain some of this variability (Cotterell et al., 2018). We replicate previous analyses and find additional new evidence for a performance gap between agglutinative and fusional languages, where fusional languages, such as English, tend to have better language modeling performance than morphologically more complex languages like Turkish. We then propose and test three possible causes for this performance gap: morphological alignment of tokenizers, tokenization quality, and disparities in dataset sizes and measurement. To test the morphological alignment hypothesis, we present MorphScore, a tokenizer evaluation metric, and supporting datasets for 22 languages. We find some evidence that tokenization quality explains the performance gap, but none for the role of morphological alignment. Instead we find that the performance gap is most reduced when training datasets are of equivalent size across language types, but only when scaled according to the so-called ``byte-premium''{---}the different encoding efficiencies of different languages and orthographies. These results suggest that languages of particular morphological types are not intrinsically advantaged or disadvantaged in language modeling. Differences in performance can be attributed to disparities in dataset size. These findings bear on ongoing efforts to improve performance for low-performing and under-resourced languages."
+}
