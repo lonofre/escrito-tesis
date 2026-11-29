@@ -26,7 +26,7 @@ Específicos:
 
 - Ampliar la metodología de estudios previos, incorporando una comparación más exhaustiva que utilice bases de datos de tipología lingüística recientes, por ejemplo, Grambank. Para ello, construimos a partir de estas bases una representación vectorial de las mismas lenguas que caracterizamos con BPE.
 
-- Evaluar la robustez de la comparación entre los agrupamientos de lenguas inducidos por BPE y los inducidos por bases de datos tipológicas, empleando una medida de similitud que descuente las coincidencias por azar, múltiples inicializaciones del agrupamiento y una línea base aleatoria con la cual contrastar los resultados.
+- Evaluar la robustez de la comparación entre los agrupamientos de lenguas inducidos por BPE y los inducidos por bases de datos tipológicas, empleando una medida de similitud que descuente las coincidencias por azar, múltiples inicializaciones del agrupamiento y contrastando los resultados con una línea base aleatoria.
 
 == Preguntas de investigación
 

@@ -7,7 +7,7 @@ Para extender ese contraste conviene entender cómo #cite(<ximena-bpe-2023>, for
 
 === Agrupamiento
 
-El agrupamiento (_clustering_) es una técnica de aprendizaje de máquina no supervisado. Consiste en dividir un conjunto de instancias en grupos (_clusters_), de modo que las instancias dentro de cada grupo sean más parecidas entre sí que con los de otros grupos. Para determinar esta similitud se toman en cuenta los atributos de los datos, comúnmente a través de medidas de distancia @han2012data.
+El agrupamiento (_clustering_) es una técnica de aprendizaje de máquina no supervisado. Consiste en dividir un conjunto de instancias en grupos (_clusters_), de modo que las instancias dentro de cada grupo sean más parecidas entre sí que con las de otros grupos. Para determinar esta similitud se toman en cuenta los atributos de los datos, comúnmente a través de medidas de distancia @han2012data.
 
 Los algoritmos de agrupamiento pueden clasificarse en distintos enfoques @han2012data. Los métodos jerárquicos construyen una descomposición en varios niveles, fusionando o dividiendo grupos sucesivamente, sin poder corregir después las decisiones tomadas. Los métodos basados en densidad definen los grupos como regiones densas separadas por zonas de baja densidad, lo que permite detectar formas arbitrarias y filtrar valores atípicos (_outliers_). Por último, los métodos de particionamiento dividen los datos en $k$ grupos excluyentes según la distancia, siendo eficaces en conjuntos pequeños o medianos y tendiendo a formar grupos esféricos. Uno de sus algoritmos más representativos, y el que utilizamos en este trabajo, es k-medias.
 
