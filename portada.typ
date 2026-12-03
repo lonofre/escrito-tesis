@@ -23,7 +23,7 @@
 
     #v(1cm)
 
-    Que para obtener el título de:
+    Que para obtener el título de
 
     #v(0.5cm)
 
@@ -31,7 +31,7 @@
 
     #v(1.5cm)
 
-    P R E S E N T A:
+    P R E S E N T  A :
 
     #v(0.5cm)
 
