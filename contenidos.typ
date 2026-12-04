@@ -3,7 +3,7 @@
   strong(it)
 }
 
-#outline(
-  title: "Contenidos"
-)
+#heading(numbering: none, outlined: false, bookmarked: true)[Contenidos]
+
+#outline(title: none)
 #pagebreak()
